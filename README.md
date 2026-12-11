@@ -1,5 +1,4 @@
-## Hi there 👋
-
+## Hi there 
 <!--
 **juan-carrillo6/juan-carrillo6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
